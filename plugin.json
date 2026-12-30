@@ -1,0 +1,29 @@
+{
+  "name": "Hivez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Hvez",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "HIVEZ",
+  "knobs": [
+    { "parameter": 1, "label": "Pitch" },
+    { "parameter": 2, "label": "Decay" },
+    { "parameter": 3, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 4, "label": "Polar" },
+    { "parameter": 5, "label": "Flatten" },
+    { "parameter": 6, "label": "Morph X" }
+  ],
+  "file32": "VST/hivez-arm32.so",
+  "file64": "VST/hivez-arm64.so",
+  "description": "Eight tuned combs and a pad that moves between four sounds",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}

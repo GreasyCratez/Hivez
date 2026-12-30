@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "hivez",
+  "kind": "effect",
+  "style": "filter-eq",
+  "family": "Filter",
+  "tags": ["resonator", "drone", "morphing", "stereo", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "filter", "stereo"],
+  "vst3": "Fx|Filter"
+}
